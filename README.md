@@ -1,4 +1,4 @@
-# capstone-project-Hemant-262
+# capstone-project-krish jangra 2401010227
 # 🛡️ Mini AI Cybersecurity Assistant
 ### ENSP355 – AI in Cyber Security | Capstone Project
 
